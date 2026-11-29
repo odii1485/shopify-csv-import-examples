@@ -18,4 +18,6 @@ Practice reviewing changes to an existing Shopify catalog with four pairs of syn
 
 Use the [free import approval sheet](https://catalogguard.pages.dev/shopify-csv-import-approval) to record the candidate filename, intended changes and rows to check in Shopify's import preview. For the rules on matching handles and included blank fields, see [Shopify's product CSV documentation](https://help.shopify.com/en/manual/products/import-export/using-csv).
 
+The price exercise is also available in [Deutsch](https://catalogguard.pages.dev/shopify-preise-per-csv-aendern), [español](https://catalogguard.pages.dev/revisar-csv-productos-shopify) and [português do Brasil](https://catalogguard.pages.dev/revisar-csv-produtos-shopify). The scanner interface is in English.
+
 Catalog Guard maintains these examples and is independent of Shopify. The linked demos run in your browser and show up to three findings without sign-in. The complete reports are available for US$29 per month.
