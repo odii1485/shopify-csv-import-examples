@@ -1,0 +1,4 @@
+URL handle,Title,Option1 name,Option1 value,Product image URL,Image position
+linen-tote,Linen Tote,Title,Default Title,https://example.com/linen-tote-front.jpg,1
+field-mug,Field Mug,Title,Default Title,,
+linen-tote,,,,https://example.com/linen-tote-detail.jpg,2
