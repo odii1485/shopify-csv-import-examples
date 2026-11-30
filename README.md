@@ -2,6 +2,8 @@
 
 Practice reviewing changes to an existing Shopify catalog with four pairs of synthetic CSVs. Open a pair in a spreadsheet, keep the original untouched, and decide which changes you would approve. Each exercise also has a browser demo that opens with both files loaded.
 
+[Download the practice workbook and all nine CSV files](https://github.com/odii1485/shopify-csv-import-examples/releases/download/v1.0.0/shopify-csv-practice.zip). Extract the ZIP and open `workshop.html` to work through each decision before revealing its answer.
+
 | Exercise | Original export | Candidate file | Run the comparison |
 | --- | --- | --- | --- |
 | Change one T-shirt price | [Original prices](examples/shopify-price-original.csv) | [Edited prices](examples/shopify-price-edited.csv) | [Open price demo](https://catalogguard.pages.dev/?example=price#scanner) |

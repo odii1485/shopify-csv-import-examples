@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shopify CSV practice workbook | Catalog Guard</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172f29; background: #fafaf5; }
+    body { max-width: 45rem; padding: 1.25rem; margin: auto; line-height: 1.55; }
+    h1, h2 { line-height: 1.2; text-wrap: balance; }
+    h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-bottom: .5rem; }
+    h2 { font-size: 1.45rem; }
+    section { border-top: 1px solid #a7b8ab; padding: .75rem 0 1.25rem; }
+    a { color: #005b4c; text-underline-offset: .18em; }
+    a:focus-visible, summary:focus-visible { outline: 2px solid #005b4c; outline-offset: 3px; }
+    summary { color: #005b4c; cursor: pointer; font-weight: 650; }
+    details { padding: .8rem 1rem; background: #eaf1e8; }
+    details p:last-child { margin-bottom: 0; }
+    footer { border-top: 1px solid #a7b8ab; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Would you approve this Shopify import?</h1>
+    <p>Four practice decisions for anyone who edits a product catalog. Each exercise uses fictional products. Unzip the download, then open each pair of CSVs side by side in a spreadsheet. Keep the originals untouched.</p>
+    <p>For each candidate, write down your decision, the row or field that supports it, and any edit you would request. Reveal the answer when you are ready. The files and answers work offline. The browser comparisons open Catalog Guard with the sample already loaded.</p>
+    <section>
+      <h2>Raise the price of one T-shirt size</h2>
+      <p>The merchandising team wants Small to go from 24.00 to 27.00. Medium and the product vendor should stay as they are. Which two cells would you question?</p>
+      <p><a href="examples/shopify-price-original.csv">Original prices</a> · <a href="examples/shopify-price-edited.csv">Candidate prices</a></p>
+      <details><summary>Check your decision</summary><p>Request changes. Line 3 sets Medium to 0.00. Line 2 clears the vendor on the product's first row. The <a href="examples/shopify-price-only-template.csv">price-only candidate</a> keeps Medium at 24.00 and leaves out the Vendor column.</p></details>
+      <p><a href="https://catalogguard.pages.dev/?example=price&amp;utm_source=csv-workshop&amp;utm_medium=referral#scanner">Compare the T-shirt files online</a></p>
+    </section>
+    <section>
+      <h2>End a sale on the 12 oz mug</h2>
+      <p>The sale ends today. Return the 12 oz mug to 30.00 and remove its crossed-out price. The 16 oz mug already has its new regular price. Should the candidate keep the empty Compare-at price cell?</p>
+      <p><a href="examples/shopify-sale-current.csv">Current prices</a> · <a href="examples/shopify-sale-restore.csv">Candidate restoration</a></p>
+      <details><summary>Check your decision</summary><p>Approve the changes for this brief. On line 2 the price goes from 20.00 to 30.00 and the blank clears the old comparison price. Line 3 preserves the 16 oz mug at 36.00. Dropping the entire Compare-at price column would lose the instruction to clear the crossed-out price.</p></details>
+      <p><a href="https://catalogguard.pages.dev/?example=sale&amp;utm_source=csv-workshop&amp;utm_medium=referral#scanner">Compare the mug files online</a></p>
+    </section>
+    <section>
+      <h2>Keep an existing variant when its price changes</h2>
+      <p>Raise the price of the blue, medium camp tee to 27.00. Its SKU still matches the original. Does the candidate preserve the size that identifies the variant?</p>
+      <p><a href="examples/shopify-variants-original.csv">Original variants</a> · <a href="examples/shopify-variants-edited.csv">Candidate variants</a></p>
+      <details><summary>Check your decision</summary><p>Request a correction on line 3. The second option value changed from Medium to M. Restore Medium and keep the intended 27.00 price. The unchanged SKU is only one of the fields to check.</p></details>
+      <p><a href="https://catalogguard.pages.dev/?example=variants&amp;utm_source=csv-workshop&amp;utm_medium=referral#scanner">Compare the variant files online</a></p>
+    </section>
+    <section>
+      <h2>Review a sorted image sheet</h2>
+      <p>The store wants both tote photos and the mug photo to stay in place. Follow each product handle down the candidate sheet. Can you find both the misplaced row and the missing URL?</p>
+      <p><a href="examples/shopify-images-original.csv">Original images</a> · <a href="examples/shopify-images-edited.csv">Candidate images</a></p>
+      <details><summary>Check your decision</summary><p>Request changes. The mug on line 3 splits the tote rows on lines 2 and 4. Put the tote rows back together and restore the mug's original image URL. These sample URLs are placeholders.</p></details>
+      <p><a href="https://catalogguard.pages.dev/?example=images&amp;utm_source=csv-workshop&amp;utm_medium=referral#scanner">Compare the image files online</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>For a real import, record intended changes on the <a href="https://catalogguard.pages.dev/shopify-csv-import-approval">Catalog Guard approval sheet</a> and check Shopify's import preview. <a href="https://help.shopify.com/en/manual/products/import-export/using-csv">Shopify product CSV reference</a>.</p>
+    <p>Published by Catalog Guard, an independent tool for Shopify merchants. Each free browser demo shows up to three findings without sign-in.</p>
+  </footer>
+</body>
+</html>
