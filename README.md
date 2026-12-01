@@ -1,6 +1,6 @@
 # Shopify product CSV import exercises
 
-Practice reviewing changes to an existing Shopify catalog with four pairs of synthetic CSVs. Open a pair in a spreadsheet, keep the original untouched, and decide which changes you would approve. Each exercise also has a browser demo that opens with both files loaded.
+Practice reviewing changes to an existing Shopify catalog with four pairs of synthetic CSVs. Open a pair in a spreadsheet, keep the original untouched, and decide which changes you would approve. To compare a pair in your browser, [choose a Shopify product CSV example on Catalog Guard](https://catalogguard.pages.dev/shopify-product-csv-examples). Each demo opens with both files loaded.
 
 [Download the practice workbook and all nine CSV files](https://github.com/odii1485/shopify-csv-import-examples/releases/download/v1.0.0/shopify-csv-practice.zip). Extract the ZIP and open `workshop.html` to work through each decision before revealing its answer.
 
